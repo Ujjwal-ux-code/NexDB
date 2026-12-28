@@ -1,5 +1,13 @@
-
+# Dependencies
 node_modules/
+
+# Environment variables
 .env
+
+# Build files
 dist/
 coverage/
+
+# Logs
+*.log
+npm-debug.log*
